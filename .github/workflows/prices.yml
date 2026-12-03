@@ -1,8 +1,13 @@
 name: Refresh prices
 on:
   schedule:
+    # India (NSE) hours: 08:30-15:45 IST = 03:00-10:15 UTC
     - cron: "*/5 3-10 * * 1-5"
     - cron: "15 10 * * 1-5"
+    # US market hours: 09:30-16:00 ET = 14:30-21:00 UTC
+    - cron: "30-59/5 14 * * 1-5"
+    - cron: "*/5 15-20 * * 1-5"
+    - cron: "5 21 * * 1-5"
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Fetch prices
-        run: python3 fetch_prices.py "$(cat syms.txt)"
+        run: python3 fetch_prices.py "$(cat syms.txt)" "$(cat us_syms.txt)"
       - name: Commit
         run: |
           git config user.name "price-bot"
