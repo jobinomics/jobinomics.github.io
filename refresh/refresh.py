@@ -166,8 +166,11 @@ def cmd_build(write=True):
         why = []
         if new_q and new_q != old_q:
             why.append("quarter %s -> %s" % (old_q, new_q))
+        # A promoter move is published only after the exchange shareholding filing
+        # confirms it (main decides how it reaches him). Flag it, never auto-publish.
         if prom_old is not None and prom_new is not None and abs(prom_new - prom_old) >= 0.5:
-            why.append("promoter %.1f%% -> %.1f%%" % (prom_old, prom_new))
+            print("PROMOTER MOVED %-12s %.1f%% -> %.1f%% (needs the exchange filing before publish)"
+                  % (r["t"], prom_old, prom_new))
         if not why:
             continue
         mkt = dict(f.get("mkt") or {})
