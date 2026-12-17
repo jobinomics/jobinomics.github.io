@@ -1,0 +1,32 @@
+name: Daily lens refresh
+on:
+  schedule:
+    # 02:15 UTC = 07:45 IST, every day
+    - cron: "15 2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-lens
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install parser deps
+        run: python3 -m pip install --quiet beautifulsoup4
+      - name: Pull Screener + market facts
+        run: python3 refresh/refresh.py fetch
+      - name: Rebuild rows for names with something new
+        run: python3 refresh/refresh.py build
+      - name: Commit if the page changed
+        run: |
+          git config user.name "lens-refresh"
+          git config user.email "lens-refresh@users.noreply.github.com"
+          git add index.html refresh/fundamentals.json
+          git diff --cached --quiet && echo "no change" || {
+            git commit -m "Refresh lens scores: $(date -u +%Y-%m-%d)"
+            git pull --rebase -q
+            git push
+          }
