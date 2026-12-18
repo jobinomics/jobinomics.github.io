@@ -19,7 +19,7 @@ jobs:
       - name: Pull Screener + market facts
         run: python3 refresh/refresh.py fetch
       - name: Rebuild rows for names with something new
-        run: python3 refresh/refresh.py build
+        run: python3 refresh/refresh.py build --allow-removals
       - name: Commit if the page changed
         run: |
           git config user.name "lens-refresh"

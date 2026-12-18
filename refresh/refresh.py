@@ -108,9 +108,24 @@ def nifty6m():
 
 
 # ---------- commands ----------
+def src_url(t):
+    return "https://www.screener.in/company/%s/consolidated/" % t
+
+
+def roster_names():
+    if not os.path.exists(ROSTER):
+        return {}
+    r = json.load(open(ROSTER))
+    return {k: v for k, v in (r.get("names") or {}).items() if v != 0}
+
+
 def cmd_fetch():
     _, _, _, rows = load_index()
     holds = [r for r in rows if r.get("u") == "hold"]
+    onpage = {r["t"] for r in holds}
+    for t in roster_names():
+        if t not in onpage:
+            holds.append({"t": t, "src": src_url(t), "u": "hold", "etf": False, "new": True})
     prev = {}
     if os.path.exists(FUND):
         prev = {f["t"]: f for f in json.load(open(FUND))}
@@ -141,7 +156,7 @@ def cmd_fetch():
     return 0
 
 
-def cmd_build(write=True):
+def cmd_build(write=True, allow_removals=False):
     s, j, end, rows = load_index()
     facts = {f["t"]: f for f in json.load(open(FUND)) if f.get("t")}
     today = asof_str(now_ist())
@@ -180,8 +195,39 @@ def cmd_build(write=True):
         row = B.build_row(f, r, mkt, today)
         rows[idx] = row
         changed.append((r["t"], "; ".join(why)))
-    roster = json.load(open(ROSTER)) if os.path.exists(ROSTER) else {}
-    want = set(roster.get("names", {}))
+    want = set(roster_names())
+    have = {r["t"] for r in rows if r.get("u") == "hold"}
+
+    # add a holding the roster has and the page does not
+    added = []
+    for t in sorted(want - have):
+        f = facts.get(t)
+        if not (f and f.get("mcap") and f.get("price") and f.get("q")):
+            print("cannot add %-12s: no complete Screener facts" % t)
+            continue
+        mkt = dict(f.get("mkt") or {})
+        mkt["nifty6m"] = f.get("nifty6m")
+        seed = {"t": t, "name": f.get("name") or t, "sector": "", "u": "hold",
+                "etf": False, "sess": 247, "src": src_url(t)}
+        row = B.build_row(f, seed, mkt, today)
+        idxs = [i for i, r in enumerate(rows) if r.get("u") == "hold" and not r.get("etf")]
+        last = max(idxs) if idxs else max(i for i, r in enumerate(rows) if r.get("u") == "hold")
+        rows.insert(last + 1, row)
+        added.append(t)
+        print("add    %-12s %s  score %s" % (t, row["q"], row["score"]))
+
+    # drop a holding the roster no longer carries
+    dropped = []
+    for t in sorted(have - want):
+        if not allow_removals:
+            print("roster drops %-12s (not removed: pass --allow-removals)" % t)
+            continue
+        for i, r in enumerate(rows):
+            if r.get("t") == t and r.get("u") == "hold":
+                del rows[i]
+                dropped.append(t)
+                print("drop   %-12s" % t)
+                break
     have = {r["t"] for r in rows if r.get("u") == "hold"}
     drift = sorted(want - have) + ["-" + x for x in sorted(have - want)]
     for t, why in changed:
@@ -190,13 +236,13 @@ def cmd_build(write=True):
         print("ROSTER DRIFT: " + ", ".join(drift))
     if missing:
         print("no facts for: " + ", ".join(missing))
-    if write and changed:
+    if write and (changed or added or dropped):
         qs = sorted({f["q"] for f in facts.values() if f.get("q")})
         note = ("%s quarter is still the latest reported" % qs[-1]) if len(qs) == 1 else \
             ("latest reported quarters vary by name, up to %s" % qs[-1])
         save_index(s, j, end, rows, today, note)
         print("index.html updated, asof %s" % today)
-    if not changed:
+    if not (changed or added or dropped):
         print("nothing new reported; page left as is")
     return 2 if drift else 0
 
@@ -206,5 +252,5 @@ if __name__ == "__main__":
     if cmd == "fetch":
         sys.exit(cmd_fetch())
     if cmd == "build":
-        sys.exit(cmd_build(True))
+        sys.exit(cmd_build(True, "--allow-removals" in sys.argv))
     sys.exit(cmd_build(False))

@@ -107,7 +107,7 @@ def build_row(f, old, mkt, asof):
         mkt = dict(mkt)
         mkt["chg"] = (old or {}).get("chg", 0)
         mkt["liq"] = None
-        if old:
+        if old and old.get("lenses"):
             mo_s, mo_v, mo_w = (old["lenses"]["momentum"]["s"], old["lenses"]["momentum"]["v"],
                                 old["lenses"]["momentum"]["w"])
 

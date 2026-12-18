@@ -84,6 +84,8 @@ def _clean(s):
 def parse(html):
     soup = BeautifulSoup(html, "html.parser")
     d = {}
+    if soup.title:
+        d["title"] = soup.title.get_text(" ", strip=True)
     q = _table(soup, "quarters")
     if not q:
         raise ValueError("no quarterly table")
@@ -122,6 +124,9 @@ def facts(d, ticker):
         return v[j] if 0 <= j < len(v) else None
     labs = [_clean(x) for x in labs]
     f = {"t": ticker, "q": labs[-1], "labels": labs[-6:], "nq": n}
+    ti = d.get("title") or ""
+    m = re.match(r"(.+?) share price", ti)
+    f["name"] = m.group(1).strip() if m else ticker
     for row, key in (("Sales", "sales"), ("Operating Profit", "op"),
                      ("OPM %", "opm"), ("Net Profit", "np"),
                      ("Other Income", "oi"), ("Profit before tax", "pbt")):
