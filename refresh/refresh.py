@@ -13,8 +13,9 @@ FUND = os.path.join(HERE, "fundamentals.json")
 ROSTER = os.path.join(HERE, "roster.json")
 INDEX = os.path.join(ROOT, "index.html")
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
-UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
+# Yahoo 429s a browser-like UA from datacenter IPs; the plain string is what the
+# price bot uses and what Yahoo still serves.
+UA = "Mozilla/5.0"
 
 sys.path.insert(0, HERE)
 import screener_parse as SP  # noqa: E402
@@ -62,6 +63,7 @@ def yahoo(sym, rng="1y"):
          "?range=%s&interval=1d" % rng)
     for _ in range(3):
         try:
+            time.sleep(0.4)
             req = urllib.request.Request(u, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=25) as r:
                 d = json.load(r)["chart"]["result"][0]
@@ -202,8 +204,13 @@ def cmd_build(write=True, allow_removals=False):
     added = []
     for t in sorted(want - have):
         f = facts.get(t)
+        mk = (f or {}).get("mkt") or {}
         if not (f and f.get("mcap") and f.get("price") and f.get("q")):
             print("cannot add %-12s: no complete Screener facts" % t)
+            continue
+        if not (mk.get("price") and mk.get("ma50") and mk.get("ret6m") and f.get("nifty6m")):
+            print("cannot add %-12s: no Yahoo history this run, so momentum and the "
+                  "liquidity gate cannot be decided" % t)
             continue
         mkt = dict(f.get("mkt") or {})
         mkt["nifty6m"] = f.get("nifty6m")

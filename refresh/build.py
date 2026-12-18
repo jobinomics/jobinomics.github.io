@@ -99,6 +99,9 @@ def build_row(f, old, mkt, asof):
         tests.append(("Beats Nifty 500 over 6 months", mkt["ret6m"] > mkt["nifty6m"],
                       "%+.1f%% vs %+.1f%%" % (mkt["ret6m"], mkt["nifty6m"])))
     mo_s, mo_v, mo_w = L.momentum(tests)
+    if len(tests) < 2:
+        mo_s, mo_v = L.NA, "n/a"
+        mo_w = "Market data incomplete this run"
     if old and old.get("etf"):
         mo_s, mo_v = L.NA, "n/a"
     if not mkt.get("price"):
