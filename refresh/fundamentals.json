@@ -11,6 +11,7 @@
    "Sep 2026"
   ],
   "nq": 10,
+  "name": "Aditya Infotech Ltd",
   "sales": [
    740.0,
    920.0,
@@ -94,16 +95,16 @@
    74.71,
    71.8
   ],
-  "mcap": 53888.0,
-  "pe": 87.2,
-  "price": 4393.0,
+  "mcap": 54157.0,
+  "pe": 87.7,
+  "price": 4415.0,
   "hi52": 4682.0,
   "lo52": 1348.0,
   "roe": 25.4,
   "roce": 28.6,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "ATHERENERG",
@@ -117,6 +118,7 @@
    "Sep 2026"
   ],
   "nq": 10,
+  "name": "Ather Energy Ltd",
   "sales": [
    676.08,
    644.58,
@@ -200,16 +202,16 @@
    40.72,
    42.33
   ],
-  "mcap": 83365.0,
+  "mcap": 86429.0,
   "pe": null,
-  "price": 2098.0,
-  "hi52": 2110.0,
+  "price": 2175.0,
+  "hi52": 2175.0,
   "lo52": 589.0,
   "roe": -19.9,
   "roce": null,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "SHADOWFAX",
@@ -223,6 +225,7 @@
    "Sep 2026"
   ],
   "nq": 8,
+  "name": "Shadowfax Technologies Ltd",
   "sales": [
    824.0,
    982.0,
@@ -306,16 +309,16 @@
    16.51,
    16.46
   ],
-  "mcap": 19124.0,
-  "pe": 85.4,
-  "price": 325.0,
-  "hi52": 332.0,
+  "mcap": 19565.0,
+  "pe": 87.3,
+  "price": 332.0,
+  "hi52": 334.0,
   "lo52": 98.6,
   "roe": 10.4,
   "roce": 10.0,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "SOLARINDS",
@@ -329,6 +332,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Solar Industries India Ltd",
   "sales": [
    2154.0,
    2082.0,
@@ -412,16 +416,16 @@
    73.15,
    73.15
   ],
-  "mcap": 181410.0,
-  "pe": 80.1,
-  "price": 20048.0,
+  "mcap": 180075.0,
+  "pe": 79.6,
+  "price": 19900.0,
   "hi52": 22700.0,
-  "lo52": 11641.0,
+  "lo52": 11714.0,
   "roe": 32.6,
   "roce": 38.1,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "MILKYMIST",
@@ -434,6 +438,7 @@
    "Sep 2026"
   ],
   "nq": 5,
+  "name": "Milky Mist Dairy Food Ltd",
   "sales": [
    678.0,
    769.0,
@@ -510,16 +515,16 @@
   "promoter": [
    79.51
   ],
-  "mcap": 22718.0,
-  "pe": 129.0,
-  "price": 295.0,
+  "mcap": 23415.0,
+  "pe": 133.0,
+  "price": 304.0,
   "hi52": 372.0,
   "lo52": 165.0,
   "roe": 32.1,
   "roce": 13.7,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "ANANDRATHI",
@@ -533,6 +538,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Anand Rathi Wealth Ltd",
   "sales": [
    274.0,
    297.0,
@@ -616,16 +622,16 @@
    41.37,
    40.95
   ],
-  "mcap": 41369.0,
-  "pe": 91.0,
-  "price": 2492.0,
-  "hi52": 2497.0,
+  "mcap": 41593.0,
+  "pe": 91.5,
+  "price": 2505.0,
+  "hi52": 2516.0,
   "lo52": 1354.0,
   "roe": 47.3,
   "roce": 59.2,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "LLOYDSME",
@@ -639,6 +645,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Lloyds Metals & Energy Ltd",
   "sales": [
    2384.0,
    3652.0,
@@ -722,16 +729,16 @@
    61.63,
    61.61
   ],
-  "mcap": 89181.0,
-  "pe": 17.0,
-  "price": 1584.0,
+  "mcap": 88686.0,
+  "pe": 16.9,
+  "price": 1575.0,
   "hi52": 2127.0,
   "lo52": 1043.0,
   "roe": 36.6,
   "roce": 27.3,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "YATHARTH",
@@ -745,6 +752,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Yatharth Hospital & Trauma Care Services Ltd",
   "sales": [
    258.0,
    279.0,
@@ -828,16 +836,16 @@
    55.8,
    55.8
   ],
-  "mcap": 10459.0,
-  "pe": 54.9,
-  "price": 1086.0,
+  "mcap": 10493.0,
+  "pe": 55.1,
+  "price": 1089.0,
   "hi52": 1184.0,
   "lo52": 538.0,
   "roe": 10.2,
   "roce": 12.9,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "RENTOMOJO",
@@ -850,6 +858,7 @@
    "Sep 2026"
   ],
   "nq": 5,
+  "name": "Rentomojo Ltd",
   "sales": [
    84.0,
    93.0,
@@ -926,16 +935,16 @@
   "promoter": [
    19.75
   ],
-  "mcap": 6349.0,
-  "pe": 81.5,
-  "price": 610.0,
-  "hi52": 652.0,
+  "mcap": 6435.0,
+  "pe": 82.6,
+  "price": 618.0,
+  "hi52": 658.0,
   "lo52": 480.0,
   "roe": 45.4,
   "roce": 21.5,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "KALYANKJIL",
@@ -949,6 +958,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Kalyan Jewellers India Ltd",
   "sales": [
    7268.0,
    7856.0,
@@ -1032,7 +1042,7 @@
    62.86,
    62.85
   ],
-  "mcap": 73066.0,
+  "mcap": 73019.0,
   "pe": 46.4,
   "price": 707.0,
   "hi52": 729.0,
@@ -1041,7 +1051,7 @@
   "roce": 21.2,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "JIOFIN",
@@ -1055,6 +1065,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Jio Financial Services Ltd",
   "sales": [
    612.0,
    981.0,
@@ -1138,16 +1149,16 @@
    49.13,
    50.99
   ],
-  "mcap": 143334.0,
-  "pe": 83.7,
-  "price": 209.0,
+  "mcap": 144738.0,
+  "pe": 84.6,
+  "price": 211.0,
   "hi52": 306.0,
   "lo52": 203.0,
   "roe": 1.19,
   "roce": 1.86,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "BLACKBUCK",
@@ -1161,6 +1172,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Blackbuck Ltd",
   "sales": [
    144.0,
    151.0,
@@ -1244,16 +1256,16 @@
    25.0,
    24.99
   ],
-  "mcap": 9628.0,
-  "pe": 52.4,
-  "price": 517.0,
+  "mcap": 9590.0,
+  "pe": 52.2,
+  "price": 515.0,
   "hi52": 707.0,
   "lo52": 495.0,
   "roe": 12.2,
   "roce": 12.8,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "AVL",
@@ -1267,6 +1279,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Aditya Vision Ltd",
   "sales": [
    940.0,
    458.0,
@@ -1350,16 +1363,16 @@
    47.14,
    47.14
   ],
-  "mcap": 6292.0,
-  "pe": 43.3,
-  "price": 487.0,
+  "mcap": 6306.0,
+  "pe": 43.4,
+  "price": 488.0,
   "hi52": 705.0,
   "lo52": 437.0,
   "roe": 18.7,
   "roce": 17.1,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "NEULANDLAB",
@@ -1373,6 +1386,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Neuland Laboratories Ltd",
   "sales": [
    293.0,
    514.0,
@@ -1456,16 +1470,16 @@
    32.62,
    32.26
   ],
-  "mcap": 29162.0,
-  "pe": 64.4,
-  "price": 22730.0,
+  "mcap": 29445.0,
+  "pe": 65.1,
+  "price": 22950.0,
   "hi52": 24235.0,
   "lo52": 11500.0,
   "roe": 21.3,
   "roce": 26.5,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "BSE",
@@ -1479,6 +1493,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "BSE Ltd",
   "sales": [
    958.0,
    1068.0,
@@ -1559,16 +1574,16 @@
    60.0
   ],
   "promoter": [],
-  "mcap": 161604.0,
-  "pe": 52.4,
-  "price": 3962.0,
+  "mcap": 161237.0,
+  "pe": 52.3,
+  "price": 3953.0,
   "hi52": 4447.0,
   "lo52": 2377.0,
   "roe": 46.0,
   "roce": 60.0,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "ZOTA",
@@ -1582,6 +1597,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Zota Health Care Ltd",
   "sales": [
    104.0,
    129.0,
@@ -1665,16 +1681,16 @@
    49.38,
    49.38
   ],
-  "mcap": 4650.0,
+  "mcap": 4586.0,
   "pe": null,
-  "price": 1343.0,
-  "hi52": 1655.0,
+  "price": 1324.0,
+  "hi52": 1585.0,
   "lo52": 1022.0,
   "roe": -15.0,
   "roce": -8.47,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "PWL",
@@ -1688,6 +1704,7 @@
    "Sep 2026"
   ],
   "nq": 9,
+  "name": "Physicswallah Ltd",
   "sales": [
    847.0,
    1051.0,
@@ -1771,16 +1788,16 @@
    71.27,
    71.17
   ],
-  "mcap": 40686.0,
-  "pe": 272.0,
-  "price": 140.0,
+  "mcap": 41219.0,
+  "pe": 275.0,
+  "price": 142.0,
   "hi52": 159.0,
   "lo52": 77.7,
   "roe": -0.63,
   "roce": 3.99,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "VMM",
@@ -1794,6 +1811,7 @@
    "Sep 2026"
   ],
   "nq": 12,
+  "name": "Vishal Mega Mart Ltd",
   "sales": [
    3140.0,
    2981.0,
@@ -1877,16 +1895,16 @@
    40.09,
    40.02
   ],
-  "mcap": 36650.0,
-  "pe": 40.8,
-  "price": 78.2,
+  "mcap": 39030.0,
+  "pe": 43.5,
+  "price": 83.3,
   "hi52": 140.0,
   "lo52": 76.1,
   "roe": 12.2,
   "roce": 15.2,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "ETERNAL",
@@ -1900,6 +1918,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Eternal Ltd",
   "sales": [
    7167.0,
    13590.0,
@@ -1980,16 +1999,16 @@
    2.0
   ],
   "promoter": [],
-  "mcap": 391322.0,
-  "pe": 794.0,
-  "price": 406.0,
+  "mcap": 397932.0,
+  "pe": 807.0,
+  "price": 412.0,
   "hi52": 414.0,
   "lo52": 213.0,
   "roe": 0.94,
   "roce": 2.48,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "MCX",
@@ -2003,6 +2022,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Multi Commodity Exchange of India Ltd",
   "sales": [
    373.0,
    374.0,
@@ -2083,16 +2103,16 @@
    71.0
   ],
   "promoter": [],
-  "mcap": 103251.0,
+  "mcap": 103348.0,
   "pe": 57.4,
-  "price": 4049.0,
+  "price": 4053.0,
   "hi52": 4198.0,
-  "lo52": 1990.0,
+  "lo52": 2036.0,
   "roe": 56.3,
   "roce": 71.4,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "TITAN",
@@ -2106,6 +2126,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Titan Company Ltd",
   "sales": [
    16523.0,
    18725.0,
@@ -2189,16 +2210,16 @@
    52.9,
    52.9
   ],
-  "mcap": 417965.0,
-  "pe": 58.7,
-  "price": 4708.0,
+  "mcap": 416780.0,
+  "pe": 58.6,
+  "price": 4695.0,
   "hi52": 5187.0,
   "lo52": 3821.0,
   "roe": 37.7,
   "roce": 20.5,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "MOTILALOFS",
@@ -2212,6 +2233,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Motilal Oswal Financial Services Ltd",
   "sales": [
    2737.0,
    1850.0,
@@ -2295,16 +2317,16 @@
    67.2,
    66.7
   ],
-  "mcap": 77907.0,
-  "pe": 28.9,
-  "price": 1290.0,
+  "mcap": 77780.0,
+  "pe": 28.8,
+  "price": 1287.0,
   "hi52": 1330.0,
   "lo52": 615.0,
   "roe": 15.5,
   "roce": 12.7,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "INDHOTEL",
@@ -2318,6 +2340,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Indian Hotels Co Ltd",
   "sales": [
    2041.0,
    2041.0,
@@ -2401,16 +2424,16 @@
    38.12,
    38.12
   ],
-  "mcap": 127056.0,
+  "mcap": 127013.0,
   "pe": 63.2,
-  "price": 893.0,
+  "price": 892.0,
   "hi52": 944.0,
   "lo52": 565.0,
   "roe": 15.4,
   "roce": 17.1,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "MEESHO",
@@ -2424,6 +2447,7 @@
    "Sep 2026"
   ],
   "nq": 8,
+  "name": "Meesho Ltd",
   "sales": [
    2504.0,
    3074.0,
@@ -2507,16 +2531,16 @@
    16.41,
    16.34
   ],
-  "mcap": 121120.0,
+  "mcap": 122162.0,
   "pe": null,
-  "price": 262.0,
+  "price": 264.0,
   "hi52": 278.0,
   "lo52": 126.0,
   "roe": -46.2,
   "roce": -40.0,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "PAYTM",
@@ -2530,6 +2554,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "One 97 Communications Ltd",
   "sales": [
    1918.0,
    2061.0,
@@ -2610,16 +2635,16 @@
    5.0
   ],
   "promoter": [],
-  "mcap": 105715.0,
-  "pe": 126.0,
-  "price": 1645.0,
+  "mcap": 106718.0,
+  "pe": 127.0,
+  "price": 1661.0,
   "hi52": 1960.0,
   "lo52": 931.0,
   "roe": 4.64,
   "roce": 4.96,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "POWERINDIA",
@@ -2633,6 +2658,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Hitachi Energy India Ltd",
   "sales": [
    1479.0,
    1833.0,
@@ -2725,7 +2751,7 @@
   "roce": null,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "LENSKART",
@@ -2739,6 +2765,7 @@
    "Sep 2026"
   ],
   "nq": 9,
+  "name": "Lenskart Solutions Ltd",
   "sales": [
    1894.0,
    2096.0,
@@ -2822,16 +2849,16 @@
    17.53,
    17.52
   ],
-  "mcap": 126516.0,
+  "mcap": 126568.0,
   "pe": 162.0,
-  "price": 727.0,
+  "price": 728.0,
   "hi52": 767.0,
-  "lo52": 403.0,
+  "lo52": 418.0,
   "roe": 6.55,
   "roce": 8.08,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "SKYGOLD",
@@ -2845,6 +2872,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Sky Gold & Diamonds Ltd",
   "sales": [
    1131.0,
    1484.0,
@@ -2928,16 +2956,16 @@
    51.74,
    45.79
   ],
-  "mcap": 15416.0,
-  "pe": 38.4,
-  "price": 881.0,
+  "mcap": 15386.0,
+  "pe": 38.3,
+  "price": 879.0,
   "hi52": 1084.0,
   "lo52": 285.0,
   "roe": 28.9,
   "roce": 26.9,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "APOLLOHOSP",
@@ -2951,6 +2979,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Apollo Hospitals Enterprise Ltd",
   "sales": [
    5842.0,
    6189.0,
@@ -3034,16 +3063,16 @@
    28.02,
    28.02
   ],
-  "mcap": 138155.0,
-  "pe": 61.0,
-  "price": 9608.0,
-  "hi52": 9646.0,
+  "mcap": 137681.0,
+  "pe": 60.8,
+  "price": 9576.0,
+  "hi52": 9669.0,
   "lo52": 6680.0,
   "roe": 21.5,
   "roce": 17.4,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "MEDANTA",
@@ -3057,6 +3086,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Global Health Ltd",
   "sales": [
    1031.0,
    1099.0,
@@ -3140,29 +3170,29 @@
    33.0,
    33.0
   ],
-  "mcap": 40873.0,
-  "pe": 63.2,
-  "price": 1520.0,
+  "mcap": 41232.0,
+  "pe": 63.7,
+  "price": 1534.0,
   "hi52": 1569.0,
   "lo52": 955.0,
   "roe": 15.2,
   "roce": 17.4,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
  },
  {
   "t": "GOLDBEES",
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026",
+  "fetched": "18 Dec 2026",
   "q": null
  },
  {
   "t": "SILVER",
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026",
+  "fetched": "18 Dec 2026",
   "q": null
  },
  {
@@ -3177,6 +3207,7 @@
    "Sep 2026"
   ],
   "nq": 13,
+  "name": "Lumax Auto Technologies Ltd",
   "sales": [
    1026.0,
    1156.0,
@@ -3260,15 +3291,229 @@
    55.98,
    55.98
   ],
-  "mcap": 16586.0,
-  "pe": 44.8,
-  "price": 2434.0,
+  "mcap": 16615.0,
+  "pe": 44.9,
+  "price": 2438.0,
   "hi52": 2538.0,
   "lo52": 1221.0,
   "roe": 26.4,
   "roce": 21.2,
   "mkt": {},
   "nifty6m": null,
-  "fetched": "17 Dec 2026"
+  "fetched": "18 Dec 2026"
+ },
+ {
+  "t": "IGIL",
+  "q": "Sep 2026",
+  "labels": [
+   "Jun 2025",
+   "Sep 2025",
+   "Dec 2025",
+   "Mar 2026",
+   "Jun 2026",
+   "Sep 2026"
+  ],
+  "nq": 12,
+  "name": "International Gemological Institute Limited",
+  "sales": [
+   301.0,
+   304.0,
+   320.0,
+   369.0,
+   371.0,
+   398.0
+  ],
+  "op": [
+   174.0,
+   176.0,
+   191.0,
+   236.0,
+   224.0,
+   245.0
+  ],
+  "opm": [
+   58.0,
+   58.0,
+   60.0,
+   64.0,
+   60.0,
+   61.0
+  ],
+  "np": [
+   127.0,
+   130.0,
+   135.0,
+   180.0,
+   166.0,
+   186.0
+  ],
+  "oi": [
+   14.0,
+   12.0,
+   11.0,
+   18.0,
+   16.0,
+   19.0
+  ],
+  "pbt": [
+   175.0,
+   175.0,
+   188.0,
+   239.0,
+   223.0,
+   246.0
+  ],
+  "sales_annual": [
+   491.0,
+   898.0,
+   1053.0,
+   1598.0
+  ],
+  "np_annual": [
+   331.0,
+   427.0,
+   711.0
+  ],
+  "ocf_annual": [
+   303.0,
+   393.0,
+   624.0
+  ],
+  "oi_fy": [
+   63.0
+  ],
+  "pbt_fy": [
+   969.0
+  ],
+  "debtor": [
+   51.0,
+   57.0,
+   66.0
+  ],
+  "roce_annual": [
+   158.0,
+   69.0
+  ],
+  "promoter": [
+   76.55,
+   76.55
+  ],
+  "mcap": 20070.0,
+  "pe": 30.2,
+  "price": 464.0,
+  "hi52": 519.0,
+  "lo52": 287.0,
+  "roe": 55.8,
+  "roce": 69.2,
+  "mkt": {},
+  "nifty6m": null,
+  "fetched": "18 Dec 2026"
+ },
+ {
+  "t": "RADICO",
+  "q": "Sep 2026",
+  "labels": [
+   "Jun 2025",
+   "Sep 2025",
+   "Dec 2025",
+   "Mar 2026",
+   "Jun 2026",
+   "Sep 2026"
+  ],
+  "nq": 13,
+  "name": "Radico Khaitan Ltd",
+  "sales": [
+   1506.0,
+   1494.0,
+   1547.0,
+   1504.0,
+   1685.0,
+   1745.0
+  ],
+  "op": [
+   232.0,
+   238.0,
+   267.0,
+   284.0,
+   349.0,
+   357.0
+  ],
+  "opm": [
+   15.0,
+   16.0,
+   17.0,
+   19.0,
+   21.0,
+   20.0
+  ],
+  "np": [
+   131.0,
+   140.0,
+   155.0,
+   179.0,
+   230.0,
+   232.0
+  ],
+  "oi": [
+   -5.0,
+   3.0,
+   -7.0,
+   10.0,
+   9.0,
+   7.0
+  ],
+  "pbt": [
+   175.0,
+   187.0,
+   206.0,
+   237.0,
+   305.0,
+   309.0
+  ],
+  "sales_annual": [
+   3133.0,
+   4106.0,
+   4843.0,
+   6037.0
+  ],
+  "np_annual": [
+   262.0,
+   346.0,
+   604.0
+  ],
+  "ocf_annual": [
+   166.0,
+   363.0,
+   743.0
+  ],
+  "oi_fy": [
+   1.0
+  ],
+  "pbt_fy": [
+   805.0
+  ],
+  "debtor": [
+   87.0,
+   89.0,
+   72.0
+  ],
+  "roce_annual": [
+   16.0,
+   24.0
+  ],
+  "promoter": [
+   40.19,
+   40.18
+  ],
+  "mcap": 59255.0,
+  "pe": 73.8,
+  "price": 4422.0,
+  "hi52": 4809.0,
+  "lo52": 2500.0,
+  "roe": 20.3,
+  "roce": 24.2,
+  "mkt": {},
+  "nifty6m": null,
+  "fetched": "18 Dec 2026"
  }
 ]
