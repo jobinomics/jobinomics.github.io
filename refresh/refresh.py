@@ -158,7 +158,7 @@ def cmd_fetch():
     return 0
 
 
-def cmd_build(write=True, allow_removals=False):
+def cmd_build(write=True, allow_removals=False, force=()):
     s, j, end, rows = load_index()
     facts = {f["t"]: f for f in json.load(open(FUND)) if f.get("t")}
     today = asof_str(now_ist())
@@ -181,6 +181,8 @@ def cmd_build(write=True, allow_removals=False):
             prom_old = float(m.group(2))
         prom_new = (f.get("promoter") or [None, None])[-1]
         why = []
+        if r["t"] in force:
+            why.append("forced rebuild")
         if new_q and new_q != old_q:
             why.append("quarter %s -> %s" % (old_q, new_q))
         # A promoter move is published only after the exchange shareholding filing
@@ -259,5 +261,9 @@ if __name__ == "__main__":
     if cmd == "fetch":
         sys.exit(cmd_fetch())
     if cmd == "build":
-        sys.exit(cmd_build(True, "--allow-removals" in sys.argv))
+        force = []
+        for a in sys.argv:
+            if a.startswith("--rebuild="):
+                force = [x.strip().upper() for x in a.split("=", 1)[1].split(",") if x.strip()]
+        sys.exit(cmd_build(True, "--allow-removals" in sys.argv, force))
     sys.exit(cmd_build(False))
