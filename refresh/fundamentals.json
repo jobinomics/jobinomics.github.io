@@ -103,14 +103,14 @@
   "roe": 25.4,
   "roce": 28.6,
   "mkt": {
-   "price": 4393.8,
-   "chg": 186.93,
+   "price": 4395.0,
+   "chg": 187.01,
    "ma50": 4171.0,
    "ret6m": 21.5,
    "liq": 109.7
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "ATHERENERG",
@@ -223,7 +223,7 @@
    "liq": 472.5
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "SHADOWFAX",
@@ -329,14 +329,14 @@
   "roe": 10.4,
   "roce": 10.0,
   "mkt": {
-   "price": 314.15,
-   "chg": 179.0,
+   "price": 314.2,
+   "chg": 179.04,
    "ma50": 301.5,
    "ret6m": 37.4,
    "liq": 122.2
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "SOLARINDS",
@@ -449,7 +449,7 @@
    "liq": 266.2
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "MILKYMIST",
@@ -547,13 +547,13 @@
   "roe": 32.1,
   "roce": 13.7,
   "mkt": {
-   "price": 311.6,
-   "chg": 88.85,
+   "price": 311.0,
+   "chg": 88.48,
    "ma50": 312.9,
    "liq": 41.8
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "ANANDRATHI",
@@ -666,7 +666,7 @@
    "liq": 84.3
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "LLOYDSME",
@@ -772,14 +772,14 @@
   "roe": 36.6,
   "roce": 27.3,
   "mkt": {
-   "price": 1562.8,
-   "chg": 13.64,
+   "price": 1564.8,
+   "chg": 13.79,
    "ma50": 1687.1,
    "ret6m": -8.3,
    "liq": 74.2
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "YATHARTH",
@@ -885,14 +885,14 @@
   "roe": 10.2,
   "roce": 12.9,
   "mkt": {
-   "price": 1077.1,
-   "chg": 56.25,
+   "price": 1080.0,
+   "chg": 56.67,
    "ma50": 1046.3,
    "ret6m": 25.7,
    "liq": 30.8
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "RENTOMOJO",
@@ -990,13 +990,13 @@
   "roe": 45.4,
   "roce": 21.5,
   "mkt": {
-   "price": 631.35,
-   "chg": 30.86,
+   "price": 633.0,
+   "chg": 31.21,
    "ma50": 582.7,
    "liq": 105.9
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "KALYANKJIL",
@@ -1109,7 +1109,7 @@
    "liq": 687.1
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "JIOFIN",
@@ -1222,7 +1222,7 @@
    "liq": 276.7
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "BLACKBUCK",
@@ -1328,14 +1328,14 @@
   "roe": 12.2,
   "roce": 12.8,
   "mkt": {
-   "price": 523.45,
-   "chg": -21.95,
+   "price": 524.0,
+   "chg": -21.87,
    "ma50": 538.6,
    "ret6m": -6.8,
    "liq": 22.7
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "AVL",
@@ -1441,14 +1441,14 @@
   "roe": 18.7,
   "roce": 17.1,
   "mkt": {
-   "price": 465.6,
-   "chg": -8.46,
+   "price": 467.0,
+   "chg": -8.19,
    "ma50": 535.3,
    "ret6m": -27.7,
    "liq": 7.9
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "NEULANDLAB",
@@ -1554,14 +1554,14 @@
   "roe": 21.3,
   "roce": 26.5,
   "mkt": {
-   "price": 23675.0,
-   "chg": 56.93,
+   "price": 23705.0,
+   "chg": 57.13,
    "ma50": 20989.7,
    "ret6m": 31.0,
    "liq": 103.7
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "BSE",
@@ -1671,7 +1671,7 @@
    "liq": 1597.1
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "ZOTA",
@@ -1777,14 +1777,14 @@
   "roe": -15.0,
   "roce": -8.47,
   "mkt": {
-   "price": 1379.8,
-   "chg": -11.35,
+   "price": 1378.0,
+   "chg": -11.46,
    "ma50": 1313.3,
    "ret6m": -0.3,
    "liq": 7.1
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "PWL",
@@ -1890,14 +1890,14 @@
   "roe": -0.63,
   "roce": 3.99,
   "mkt": {
-   "price": 143.14,
-   "chg": 8.07,
+   "price": 143.1,
+   "chg": 8.04,
    "ma50": 135.3,
    "ret6m": 14.4,
    "liq": 129.6
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "ETERNAL",
@@ -2007,7 +2007,7 @@
    "liq": 870.0
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "MCX",
@@ -2117,7 +2117,7 @@
    "liq": 791.9
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "TITAN",
@@ -2230,7 +2230,7 @@
    "liq": 466.2
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "MOTILALOFS",
@@ -2343,7 +2343,7 @@
    "liq": 150.8
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "INDHOTEL",
@@ -2456,7 +2456,7 @@
    "liq": 374.5
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "MEESHO",
@@ -2562,14 +2562,14 @@
   "roe": -46.2,
   "roce": -40.0,
   "mkt": {
-   "price": 266.5,
-   "chg": 35.24,
+   "price": 265.5,
+   "chg": 34.74,
    "ma50": 247.9,
    "ret6m": 41.5,
    "liq": 509.5
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "PAYTM",
@@ -2679,7 +2679,7 @@
    "liq": 691.2
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "POWERINDIA",
@@ -2792,7 +2792,7 @@
    "liq": 429.8
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "LENSKART",
@@ -2898,14 +2898,14 @@
   "roe": 6.55,
   "roce": 8.08,
   "mkt": {
-   "price": 712.3,
-   "chg": 57.59,
+   "price": 711.5,
+   "chg": 57.41,
    "ma50": 702.1,
    "ret6m": 37.9,
    "liq": 365.3
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "SKYGOLD",
@@ -3011,14 +3011,14 @@
   "roe": 28.9,
   "roce": 26.9,
   "mkt": {
-   "price": 897.85,
-   "chg": 171.87,
+   "price": 895.95,
+   "chg": 171.29,
    "ma50": 925.4,
    "ret6m": 78.4,
    "liq": 142.1
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "APOLLOHOSP",
@@ -3131,7 +3131,7 @@
    "liq": 465.6
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "MEDANTA",
@@ -3237,39 +3237,39 @@
   "roe": 15.2,
   "roce": 17.4,
   "mkt": {
-   "price": 1563.7,
-   "chg": 31.27,
+   "price": 1564.0,
+   "chg": 31.3,
    "ma50": 1416.1,
    "ret6m": 18.6,
    "liq": 42.3
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "GOLDBEES",
   "mkt": {
-   "price": 102.81,
-   "chg": -9.19,
+   "price": 102.92,
+   "chg": -9.09,
    "ma50": 110.2,
    "ret6m": -15.1,
    "liq": 393.0
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026",
+  "fetched": "27 Dec 2026",
   "q": null
  },
  {
   "t": "SILVER",
   "mkt": {
-   "price": 147.24,
-   "chg": -32.68,
+   "price": 147.36,
+   "chg": -32.63,
    "ma50": 172.5,
    "ret6m": -37.3,
    "liq": 25.6
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026",
+  "fetched": "27 Dec 2026",
   "q": null
  },
  {
@@ -3376,14 +3376,14 @@
   "roe": 26.4,
   "roce": 21.2,
   "mkt": {
-   "price": 2594.8,
-   "chg": 67.08,
+   "price": 2595.0,
+   "chg": 67.1,
    "ma50": 2237.0,
    "ret6m": 72.5,
    "liq": 37.6
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "IGIL",
@@ -3489,14 +3489,14 @@
   "roe": 55.8,
   "roce": 69.2,
   "mkt": {
-   "price": 465.05,
-   "chg": 41.4,
+   "price": 465.6,
+   "chg": 41.56,
    "ma50": 425.9,
    "ret6m": 32.0,
    "liq": 71.0
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  },
  {
   "t": "RADICO",
@@ -3609,6 +3609,6 @@
    "liq": 187.3
   },
   "nifty6m": 2.3,
-  "fetched": "26 Dec 2026"
+  "fetched": "27 Dec 2026"
  }
 ]
