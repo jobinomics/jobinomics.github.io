@@ -3,6 +3,10 @@ on:
   schedule:
     # 02:15 UTC = 07:45 IST, every day
     - cron: "15 2 * * *"
+    # GitHub's scheduler has been dropping or delaying the 02:15 fire; this
+    # second slot catches a day the first one misses. It is a no-op if the
+    # first already ran, because the job only commits on a real change.
+    - cron: "15 3 * * *"
   workflow_dispatch:
     inputs:
       rebuild:
